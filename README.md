@@ -83,7 +83,7 @@ An AI and data-driven counselling intelligence concept designed to help students
 
 I'm always open to discussing technology, collaborating on projects, or exploring new opportunities.
 
-**Email:** YOUR_EMAIL_HERE
+**Email:** shashwat.malviya123@gmail.com
 
 **GitHub:** [@shashwatt1](https://github.com/shashwatt1)
 
