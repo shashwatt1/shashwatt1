@@ -2,7 +2,7 @@
 
 ### AI & Data Science | Software Development | Cloud & AWS
 
-I'm a Final Year B.Tech CSE (AI & Data Science) student at Graphic Era University, passionate about building practical solutions using AI, data, software, and cloud technologies.
+I'm a B.Tech CSE (AI & Data Science) Graduate from Graphic Era University, passionate about building practical solutions using AI, data, software, and cloud technologies.
 
 I enjoy turning ideas into real-world applications and continuously exploring new technologies.
 
