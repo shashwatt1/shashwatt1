@@ -1,21 +1,20 @@
-# Hi, I'm Shashwat Malviya
+# Hi 👋, I'm Shashwat Malviya
 
-### AI & Data Science | Software Development | Cloud & AWS
+### AI/ML Engineer | Generative AI & RAG | Python Backend | AWS
 
-I'm a B.Tech CSE (AI & Data Science) Graduate from Graphic Era University, passionate about building practical solutions using AI, data, software, and cloud technologies.
+B.Tech CSE (AI & Data Science) graduate from Graphic Era University, focused on building practical AI systems, intelligent applications, and backend services.
 
-I enjoy turning ideas into real-world applications and continuously exploring new technologies.
+I work primarily with **Python, Machine Learning, Generative AI, RAG, FastAPI and AWS**, with hands-on experience building AI agents, data-driven applications, APIs and cloud-based systems.
 
 ---
 
-## 🚀 What I'm Up To
+## 🚀 What I Build
 
-- Exploring AI, Machine Learning, NLP & Cloud Computing
-- Currently learning Generative AI, RAG, System Design & Advanced ML
-- Building projects around AI, Data Science & EdTech
-- AWS Certified Cloud Practitioner
-- Open to collaborating on interesting AI, ML & Open Source projects
-- Always learning, experimenting and building
+* 🤖 **Generative AI & RAG systems** using LLMs, embeddings and vector search
+* 🧠 **Agentic AI applications** with tool-based workflows and structured reasoning
+* ⚙️ **Python backend & API systems** using FastAPI and REST APIs
+* ☁️ **Cloud-native applications** using AWS serverless services
+* 📊 **Data & ML applications** using Python and modern data science tools
 
 ---
 
@@ -23,39 +22,75 @@ I enjoy turning ideas into real-world applications and continuously exploring ne
 
 ### Languages
 
-Python • C++ • Java • SQL
+`Python` `C++` `Java` `SQL`
 
-### AI & Data
+### AI / Machine Learning
 
-Machine Learning • NLP • Transformers • RAG • Pandas • NumPy • Scikit-learn • Matplotlib • Seaborn
+`Machine Learning` `NLP` `Transformers` `LLMs` `RAG` `LangChain` `FAISS`
 
-### Cloud & Development
+### Backend & Development
 
-AWS • Lambda • S3 • API Gateway • Git • GitHub • Streamlit
+`FastAPI` `REST APIs` `Streamlit` `Git` `GitHub`
 
-### Core CS
+### Cloud
 
-Data Structures & Algorithms • OOP • DBMS • Operating Systems • Computer Networks
+`AWS Lambda` `S3` `API Gateway` `IAM` `CloudWatch`
+
+### Data
+
+`Pandas` `NumPy` `Scikit-learn`
 
 ---
 
-## 📂 Featured Projects
+## ⭐ Featured Projects
 
-### WSN-Based Heart Rate Monitoring System
+### 🧠 CounselorAI — Agentic RAG Decision System
 
-Arduino and Machine Learning based system for monitoring heart rate and exploring risk assessment using physiological and user-input data.
+An Agentic AI system for constraint-based college counselling using retrieval, tool invocation and LLM reasoning.
 
-**Tech:** Arduino • Python • Machine Learning • Streamlit
+**Highlights**
 
-### WhatsApp Chat Sentiment Analyzer
+* Planner-driven agent workflow
+* RAG using embeddings + FAISS
+* Tool-based eligibility and filtering
+* Conversational context handling
+* Structured recommendations and evaluation
 
-Interactive application for analyzing WhatsApp conversations and extracting sentiment and chat insights.
+**Tech:** Python • LangChain • OpenAI • FAISS • Pandas
 
-**Tech:** Python • Pandas • VADER • Streamlit • NLP
+---
 
-### CounselQ
+### 🎙️ Voice AI Assistant
 
-An AI and data-driven counselling intelligence concept designed to help students and counsellors analyze college cutoffs and make better college and branch decisions.
+AI-powered personal assistant integrating speech recognition, LLM-based reasoning, text-to-speech and facial authentication through a modular local API architecture.
+
+**Highlights**
+
+* Speech-to-text and text-to-speech pipeline
+* LLM-based query processing
+* Facial authentication
+* Encrypted audio and transcript handling
+* Modular FastAPI-based architecture
+
+**Tech:** Python • FastAPI • Whisper/Speech Recognition • LLMs • TTS
+
+---
+
+### ☁️ Serverless Document Processing API
+
+Event-driven document processing architecture built using AWS serverless services.
+
+**Architecture**
+
+`API Gateway → Lambda → S3 → Processing Lambda → CloudWatch`
+
+**Tech:** Python • Boto3 • AWS Lambda • S3 • API Gateway • IAM • CloudWatch
+
+---
+
+### 📊 CounselQ
+
+Data-driven college counselling application designed to help students analyze cutoff data and explore college and branch options.
 
 **Tech:** Python • Pandas • Streamlit • Data Analysis
 
@@ -63,30 +98,25 @@ An AI and data-driven counselling intelligence concept designed to help students
 
 ## 🏆 Certifications
 
-- AWS Certified Cloud Practitioner
-- IBM – Introduction to Data Engineering
+* **AWS Certified Cloud Practitioner**
+* **IBM — Introduction to Data Engineering**
 
 ---
 
-## 🎯 Areas of Interest
+## 🎯 Currently Interested In
 
-- Artificial Intelligence
-- Machine Learning & NLP
-- Data Science & Data Engineering
-- AWS & Cloud Computing
-- Generative AI & RAG
-- EdTech & Decision Support Systems
+`Generative AI` • `Agentic AI` • `RAG` • `LLM Applications` • `Backend Engineering` • `AWS` • `Machine Learning`
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always open to discussing technology, collaborating on projects, or exploring new opportunities.
+I'm open to opportunities and collaborations in **AI/ML, Generative AI, Backend Engineering and Cloud**.
 
-**Email:** shashwat.malviya123@gmail.com
-
-**GitHub:** [@shashwatt1](https://github.com/shashwatt1)
+* 💼 [LinkedIn](https://www.linkedin.com/in/shashwatt1/)
+* 💻 [GitHub](https://github.com/shashwatt1)
+* 🧩 [LeetCode](https://leetcode.com/u/shashwatt1/)
 
 ---
 
-### Build. Learn. Break. Fix. Repeat.
+### Build. Learn. Experiment. Ship.
